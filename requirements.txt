@@ -1,0 +1,19 @@
+# ============================================================
+# requirements.txt — Python dependencies for Azamov AI Bot
+# ============================================================
+
+# Telegram Bot Framework
+aiogram==3.13.1
+
+# Async SQLite driver
+aiosqlite==0.20.0
+
+# HTTP client (for Groq API calls)
+aiohttp==3.10.10
+
+# Settings / .env loader
+pydantic-settings==2.6.1
+pydantic==2.9.2
+
+# Environment variable loader
+python-dotenv==1.0.1

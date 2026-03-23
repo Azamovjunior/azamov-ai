@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+*.env
+
+# Database files
+database/*.db
+database/*.db-wal
+database/*.db-shm
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.mypy_cache/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
